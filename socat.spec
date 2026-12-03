@@ -7,6 +7,7 @@ Url:		http://www.dest-unreach.org/socat/
 Group:		Networking/Remote access
 Source0:	http://www.dest-unreach.org/%{name}/download/%{name}-%{version}.tar.gz
 #Patch0:	09-fix_GCC10_FTBFS.patch
+Patch1:		socat-1.8.1.3-openssl4.patch
 BuildRequires:	autoconf
 BuildRequires:	automake
 BuildRequires:	slibtool
